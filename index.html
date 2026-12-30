@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Archive — Eric Nang'omba</title>
+<meta name="description" content="Five builds from 2026, and the person on the other side of each one.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<div class="spine" aria-hidden="true">
+  <div class="spine__rail">
+    <span class="spine__tick" data-tick="hero"></span>
+    <span class="spine__tick" data-tick="ch-01"><b>01</b></span>
+    <span class="spine__tick" data-tick="ch-02"><b>02</b></span>
+    <span class="spine__tick" data-tick="ch-03"><b>03</b></span>
+    <span class="spine__tick" data-tick="ch-04"><b>04</b></span>
+    <span class="spine__tick" data-tick="ch-05"><b>05</b></span>
+    <span class="spine__tick" data-tick="end"><b>·</b></span>
+  </div>
+</div>
+
+<div class="topbar" aria-hidden="true">
+  <span class="topbar__now" data-now>00</span>
+  <span class="topbar__of">/ 05</span>
+  <span class="topbar__bar"><i data-progress></i></span>
+</div>
+
+<header class="hero" id="hero">
+  <div class="hero__top">
+    <p class="eyebrow">Personal archive · DEV New Year Challenge</p>
+    <p class="hero__year">2026</p>
+  </div>
+  <h1>This year the software<br>stopped being a demo<em>.</em></h1>
+  <p class="lede">Five things I built, and the person waiting on the other side of each one: a college registrar, a contractor with a week to bid, a law commission, a storyteller, a mechanic with a car on the lift.</p>
+
+  <p class="figline">
+    <span><b>695</b> commits</span>
+    <span><b>5</b> repositories</span>
+    <span><b>8 Sep — 29 Dec</b> 2026</span>
+  </p>
+
+  <nav class="cover" aria-label="Chapters">
+    <a class="cover__item" href="#ch-01">
+      <span class="cover__plate"><img src="assets/img/madimo.jpg" alt="" width="1200" height="750"></span>
+      <span class="cover__cap"><b>01</b><span class="cover__name">Madimo College</span></span>
+      <span class="cover__d">a portal most students never got into</span>
+    </a>
+    <a class="cover__item" href="#ch-02">
+      <span class="cover__plate"><img src="assets/img/tenderagent.jpg" alt="" width="1200" height="750"></span>
+      <span class="cover__cap"><b>02</b><span class="cover__name">TenderAgent</span></span>
+      <span class="cover__d">eighty pages, and one week to bid</span>
+    </a>
+    <a class="cover__item" href="#ch-03">
+      <span class="cover__plate"><img src="assets/img/idr.jpg" alt="" width="1200" height="750"></span>
+      <span class="cover__cap"><b>03</b><span class="cover__name">IDR portal</span></span>
+      <span class="cover__d">the clause you cannot find</span>
+    </a>
+    <a class="cover__item" href="#ch-04">
+      <span class="cover__plate"><img src="assets/img/pamchenga.jpg" alt="" width="1200" height="750"></span>
+      <span class="cover__cap"><b>04</b><span class="cover__name">Pamchenga</span></span>
+      <span class="cover__d">who owns the story after it is told</span>
+    </a>
+    <a class="cover__item" href="#ch-05">
+      <span class="cover__plate"><img src="assets/img/partsrunner.jpg" alt="" width="1200" height="750"></span>
+      <span class="cover__cap"><b>05</b><span class="cover__name">Parts Runner</span></span>
+      <span class="cover__d">the part across town</span>
+    </a>
+  </nav>
+</header>
+
+<main>
+
+<section class="chapter" id="ch-01" data-ch="01">
+  <p class="kicker"><span>01</span> Madimo College · Malawi</p>
+  <h2>A college opened its student portal. Most of the students never got in.</h2>
+  <p class="stake">Madimo College runs teaching courses in Malawi. Dan, who runs it, needed a student to sign up, set a password and open a lesson without him on the phone to each one.</p>
+
+  <figure class="shot" data-develop>
+    <span class="shot__frame">
+      <img class="shot__duo" src="assets/img/madimo.jpg" alt="The Madimo College public homepage, headed “Forming Master Educators, Servant Leaders &amp; Marketplace Missionaries”." width="1200" height="750" loading="lazy">
+      <img class="shot__colour" src="assets/img/madimo-colour.jpg" alt="" width="1200" height="750" loading="lazy" aria-hidden="true">
+    </span>
+    <figcaption><span class="shot__label">The product</span>madimocollege.netlify.app, the college’s public homepage, captured 30 December 2026.</figcaption>
+  </figure>
+
+  <figure class="exhibit">
+    <figcaption><span class="exhibit__label">Exhibit 01</span>The order a student meets the course</figcaption>
+    <div class="plate">
+      <p class="plate__meta">Certificate in Effective Teaching · Module 1</p>
+      <ol class="steps" data-mad-steps></ol>
+      <p class="plate__note" data-mad-note>The module is open. Nothing has been opened yet.</p>
+      <button class="btn" type="button" data-mad-run>Open the module</button>
+    </div>
+    <p class="exhibit__foot">A sketch of the real flow, rebuilt in the page. The live portal is behind a login.</p>
+  </figure>
+
+  <div class="cols">
+    <div>
+      <h3>What broke</h3>
+      <p>The accounts existed and the setup emails went out. Only 5 of the 24 student accounts had ever signed in, and 17 of the 21 enrolled students never had. The gap sat after the email, not inside it: nobody was walking them through the first five minutes.</p>
+    </div>
+    <div>
+      <h3>What I learnt</h3>
+      <p>Onboarding is the product. The guide now opens as the first thing inside a course, ahead of any lesson, and the reset mail says when a student who is blocked can try again.</p>
+    </div>
+  </div>
+
+  <p class="stack">next.js · typescript · postgres (neon) · netlify</p>
+  <p class="receipt">madimocollege · <span data-count="271">271</span> commits · 8 Sep to 29 Dec 2026 · <span data-count="45">45</span> test files · <span data-count="38">38</span> migrations</p>
+</section>
+
+<section class="chapter" id="ch-02" data-ch="02">
+  <p class="kicker"><span>02</span> TenderAgent · South Africa</p>
+  <h2>A tender runs to 80 pages. The contractor bidding has a week and no compliance officer.</h2>
+  <p class="stake">Small South African contractors lose work they could win, because reading an RFP properly takes a week they do not have. TenderAgent reads the document and hands back the checklist, with the clause it came from.</p>
+
+  <figure class="shot" data-develop>
+    <span class="shot__frame">
+      <img class="shot__duo" src="assets/img/tenderagent.jpg" alt="The TenderAgent front page: “Read the tender. Know what it takes. Answer once, properly.” with the create-account panel." width="1200" height="750" loading="lazy">
+      <img class="shot__colour" src="assets/img/tenderagent-colour.jpg" alt="" width="1200" height="750" loading="lazy" aria-hidden="true">
+    </span>
+    <figcaption><span class="shot__label">The product</span>tenderagent.jertinetech.co.za, the front door, captured 30 December 2026.</figcaption>
+  </figure>
+
+  <figure class="exhibit">
+    <figcaption><span class="exhibit__label">Exhibit 02</span>The checklist building itself out of a document</figcaption>
+    <div class="plate">
+      <pre class="doc">TENDER: GUARD HOUSE, ZOMBA DISTRICT
+CIDB grade 7CE · evaluation 80/20 · returnables SBD 1, 4, 6.1, 8, 9
+CSD MAAA number required · tax compliance PIN verified</pre>
+      <ul class="checklist" data-ta-list></ul>
+      <button class="btn" type="button" data-ta-run>Analyse the document</button>
+    </div>
+    <p class="exhibit__foot">A sketch of the real flow, rebuilt in the page. The document above is a sample of the shape of one; the requirements listed are the ones the tool extracts from it.</p>
+  </figure>
+
+  <div class="cols">
+    <div>
+      <h3>What broke</h3>
+      <p>The first feed put sample tenders next to real ones under a live label. I took the samples out and let the empty state say it was empty. Then the host's proxy cut OCR off at fifteen seconds, so scanned PDFs failed quietly: reading moved into a background job that gets two and a half minutes.</p>
+    </div>
+    <div>
+      <h3>What I learnt</h3>
+      <p>A checklist that is confidently wrong is worse than no checklist. Every requirement now carries the clause and the page it was read from, and the app says when it could not read the document at all.</p>
+    </div>
+  </div>
+
+  <p class="stack">vite + react · typescript · node · netlify in front of a private backend</p>
+  <p class="receipt">TenderAgent · <span data-count="126">126</span> commits · 15 Oct to 18 Dec 2026 · <span data-count="77">77</span> files under test/ · <span data-count="480">480</span> test cases</p>
+</section>
+
+<section class="chapter" id="ch-03" data-ch="03">
+  <p class="kicker"><span>03</span> IDR portal · Malawi Law Commission</p>
+  <h2>The law was published. Finding the clause that decides a case was the hard part.</h2>
+  <p class="stake">The Malawi Law Commission keeps the country's legal instruments. Before this, you had to know which PDF to open. The portal makes them searchable, readable, and downloadable with the commission's own mark on the page.</p>
+
+  <figure class="shot" data-develop>
+    <span class="shot__frame">
+      <img class="shot__duo" src="assets/img/idr.jpg" alt="The IDR repository index: “The living record of law”, with the search field and the international instruments section." width="1200" height="750" loading="lazy">
+      <img class="shot__colour" src="assets/img/idr-colour.jpg" alt="" width="1200" height="750" loading="lazy" aria-hidden="true">
+    </span>
+    <figcaption><span class="shot__label">The product</span>idrmalawilawcom.netlify.app, the repository index, captured 30 December 2026.</figcaption>
+  </figure>
+
+  <figure class="exhibit">
+    <figcaption><span class="exhibit__label">Exhibit 03</span>Search, then read the instrument itself</figcaption>
+    <div class="plate">
+      <label class="field">
+        <span class="field__label">Search the repository</span>
+        <input type="search" data-idr-input placeholder="Try: data, traffic, vat" autocomplete="off">
+      </label>
+      <ul class="results" data-idr-list></ul>
+      <div class="reader" data-idr-reader hidden></div>
+    </div>
+    <p class="exhibit__foot">A sketch of the real flow, rebuilt in the page. The documents are ones the repository holds.</p>
+  </figure>
+
+  <div class="cols">
+    <div>
+      <h3>What broke</h3>
+      <p>Some Gazette scans were upside down, so the text came out garbled and a bad scan read like a bad law. Eight were read again, and the portal now warns when a document's text looks unreliable and points back to the official PDF.</p>
+    </div>
+    <div>
+      <h3>What I learnt</h3>
+      <p>Free tiers expire. The database was archived for sitting idle, and the copy I moved to was empty when I finally needed it. There is a daily keep-alive now, and the lesson is to keep the data where you can look at it.</p>
+    </div>
+  </div>
+
+  <p class="stack">tanstack start · vite · supabase · netlify functions</p>
+  <p class="receipt">idr_lawcommission_mw · <span data-count="197">197</span> commits · <span data-count="157">157</span> of them in July · last commit 14 Dec 2026<br><span class="receipt__aside">the first commit is a template scaffold from Jan 2025; the work is July onward</span></p>
+</section>
+
+<section class="chapter" id="ch-04" data-ch="04">
+  <p class="kicker"><span>04</span> Pamchenga · Malawi</p>
+  <h2>An oral story dies on the day the person telling it does.</h2>
+  <p class="stake">Pamchenga records stories in the storyteller's own voice, in Chichewa and the languages around it. The hard part is not the recorder. It is making sure the person who told the story still owns it afterwards.</p>
+
+  <figure class="shot" data-develop>
+    <span class="shot__frame">
+      <img class="shot__duo" src="assets/img/pamchenga.jpg" alt="The Pamchenga circle screen: “Welcome to your circle”, with the record button and an empty story collection." width="1200" height="750" loading="lazy">
+      <img class="shot__colour" src="assets/img/pamchenga-colour.jpg" alt="" width="1200" height="750" loading="lazy" aria-hidden="true">
+    </span>
+    <figcaption><span class="shot__label">The product</span>pamchenga.netlify.app, a circle before its first story, captured 30 December 2026.</figcaption>
+  </figure>
+
+  <figure class="exhibit">
+    <figcaption><span class="exhibit__label">Exhibit 04</span>Two permissions, and only one of them lets a story travel</figcaption>
+    <div class="plate">
+      <div class="consent">
+        <button class="switch" type="button" data-pam="record" aria-pressed="false"><i></i><span>Permission to record</span></button>
+        <button class="switch" type="button" data-pam="share" aria-pressed="false"><i></i><span>Permission to share</span></button>
+      </div>
+      <p class="plate__note" data-pam-note>Nothing is recording. Ask before you press anything.</p>
+      <button class="btn" type="button" data-pam-run disabled>Record the story</button>
+    </div>
+    <p class="exhibit__foot">A sketch of the real rule, rebuilt in the page. Sharing stays shut until the storyteller opens it, whatever the facilitator wants.</p>
+  </figure>
+
+  <div class="cols">
+    <div>
+      <h3>What broke</h3>
+      <p>Permission to record and permission to share were the same switch. They are not the same thing. They are separate now: sharing stays blocked until the storyteller gives it, and a teaching export needs both the storyteller and the facilitator to agree.</p>
+    </div>
+    <div>
+      <h3>What I learnt</h3>
+      <p>Consent has to be a screen, not a paragraph on a terms page. And the audio is the record: a transcript is a reading aid, not the story.</p>
+    </div>
+  </div>
+
+  <p class="stack">pwa · typescript · whisper via groq · netlify</p>
+  <p class="receipt">Pamchenga · <span data-count="53">53</span> commits · 5 to 20 Nov 2026 · <span data-count="41">41</span> test cases across <span data-count="12">12</span> files</p>
+</section>
+
+<section class="chapter" id="ch-05" data-ch="05">
+  <p class="kicker"><span>05</span> Parts Runner · Cape Town</p>
+  <h2>A car sits on a lift while somebody drives across town for a brake pad.</h2>
+  <p class="stake">A mechanic without the part cannot finish the job. A runner can find it and bring it, but only if both sides agree the price before any money moves.</p>
+
+  <figure class="shot" data-develop>
+    <span class="shot__frame">
+      <img class="shot__duo" src="assets/img/partsrunner.jpg" alt="The Parts Runner workshop desk: “Post the part. A runner brings it.” above the sign-in panel." width="1200" height="750" loading="lazy">
+      <img class="shot__colour" src="assets/img/partsrunner-colour.jpg" alt="" width="1200" height="750" loading="lazy" aria-hidden="true">
+    </span>
+    <figcaption><span class="shot__label">The product</span>parts-runner.netlify.app, the workshop desk, captured 30 December 2026.</figcaption>
+  </figure>
+
+  <figure class="exhibit">
+    <figcaption><span class="exhibit__label">Exhibit 05</span>Request, quote, approve, return</figcaption>
+    <div class="plate">
+      <ol class="flow" data-pr-flow>
+        <li data-step="0"><span class="flow__k">Request</span><span class="flow__v">Toyota Hilux 2015 · front brake pads · photo attached</span></li>
+        <li data-step="1"><span class="flow__k">Runner quotes</span><span class="flow__v">R1 240 delivered, part covered before collection</span></li>
+        <li data-step="2"><span class="flow__k">Workshop approves</span><span class="flow__v">the price is agreed before the runner moves</span></li>
+        <li data-step="3"><span class="flow__k">Return recorded</span><span class="flow__v">the runner says what he holds, the workshop confirms it is back</span></li>
+      </ol>
+      <button class="btn" type="button" data-pr-next>Send the request</button>
+    </div>
+    <p class="exhibit__foot">A sketch of the real flow, rebuilt in the page. The live app is two-sided and behind a login.</p>
+  </figure>
+
+  <div class="cols">
+    <div>
+      <h3>What broke</h3>
+      <p>The landing page lost its steps in a rework, and when I put them back without numbers it read like a list of chores. The quote also had to cover the part before collection, and a workshop with an unpaid job now gets blocked.</p>
+    </div>
+    <div>
+      <h3>What I learnt</h3>
+      <p>Two-sided means two sets of trust. The mechanic needs the price before he commits, and the runner needs to know he will be paid for the trip.</p>
+    </div>
+  </div>
+
+  <p class="stack">vanilla js · supabase · netlify functions</p>
+  <p class="receipt">parts-runner · <span data-count="48">48</span> commits · 11 to 12 Dec 2026 · <span data-count="3">3</span> test files</p>
+</section>
+
+<section class="outro" id="end">
+  <p class="eyebrow">Where the numbers come from</p>
+  <p class="outro__text">Every figure on this page was read out of the repositories on 30 December 2026: commit counts from the history, file counts from the trees, test counts from the test files. Nothing here is estimated, and anything I could not check is not on the page.</p>
+  <p class="outro__text">Five builds, one year, and the same lesson in all of them: the code was the easy part. The work was the person on the other end getting what they came for.</p>
+  <p class="sign">Eric Nang'omba · Cape Town · December 2026</p>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
