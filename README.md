@@ -39,3 +39,5 @@ Netlify builds from this repository on the default branch. There is no build com
 ## Screens
 
 The product screens are captures of the live public pages, taken on 30 December 2026, cropped to a common frame and treated to sit inside the page. No personal, student, client or tender data appears in any of them.
+
+<!-- deploy preview check -->
